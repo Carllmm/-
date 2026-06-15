@@ -1,0 +1,6 @@
+[     196ms] [WARNING] Element not found: .scenes @ http://127.0.0.1:8000/static/assets/index-DUc_XaEg.js:37
+[     200ms] [WARNING] Element not found: .scenes @ http://127.0.0.1:8000/static/assets/index-DUc_XaEg.js:37
+[     203ms] [WARNING] Element not found: .series-grid @ http://127.0.0.1:8000/static/assets/index-DUc_XaEg.js:37
+[     204ms] [WARNING] Element not found: .series-grid @ http://127.0.0.1:8000/static/assets/index-DUc_XaEg.js:37
+[     265ms] [WARNING] Element not found: .matrix-wrap @ http://127.0.0.1:8000/static/assets/index-DUc_XaEg.js:37
+[     303ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/favicon.ico:0

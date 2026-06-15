@@ -1,0 +1,287 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "GST 海湾安全技术" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: GST
+        - generic [ref=e7]: 海湾安全技术
+      - navigation [ref=e8]:
+        - link "首页" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+        - link "产品介绍" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+        - link "联系" [ref=e11] [cursor=pointer]:
+          - /url: "#"
+  - main [ref=e182]:
+    - generic [ref=e184]:
+      - generic [ref=e185]: PRODUCTS
+      - heading "产品介绍" [level=1] [ref=e186]
+      - paragraph [ref=e187]: 海湾?火灾自动报警及消防联动控制系统由五大层级构成 — 探测层、现场层、控制层、 传输层与配套层。以下按产品系列展开,具体技术参数以最新产品手册为准。
+    - generic [ref=e188]:
+      - generic [ref=e189]: CATEGORIES
+      - heading "四大产品系列 · 任意组合构建完整方案" [level=2] [ref=e190]
+      - paragraph [ref=e191]: 从一颗探测器,到整套消防联动系统,海湾均提供经过认证、可追溯的产品线。
+      - generic [ref=e192]:
+        - article [ref=e193]:
+          - generic [ref=e194]: I
+          - heading "火灾探测器及接口部件" [level=3] [ref=e195]
+          - paragraph [ref=e196]: 构建系统感知前端,在火灾早期识别烟、温、光、火焰、气体等异常信号。
+          - list [ref=e198]:
+            - listitem [ref=e199]: 点型感烟火灾探测器 GST-DGNK 系列
+            - listitem [ref=e200]: 点型感温火灾探测器
+            - listitem [ref=e201]: 点型紫外火焰探测器
+            - listitem [ref=e202]: 线型光束感烟火灾探测器
+            - listitem [ref=e203]: 吸气式感烟火灾探测系统
+            - listitem [ref=e204]: 图像型火灾探测系统
+            - listitem [ref=e205]: 可燃气体探测器
+            - listitem [ref=e206]: 各类接口部件
+        - article [ref=e207]:
+          - generic [ref=e208]: II
+          - heading "现场模块及指示部件" [level=3] [ref=e209]
+          - paragraph [ref=e210]: 搭建探测与控制之间的桥梁,完成现场联动与人员告知。
+          - list [ref=e212]:
+            - listitem [ref=e213]: GST-LD-8301 输入模块
+            - listitem [ref=e214]: GST-LD-8302 输出模块
+            - listitem [ref=e215]: GST-LD-8303 输入 / 输出模块
+            - listitem [ref=e216]: 手动火灾报警按钮
+            - listitem [ref=e217]: 火灾声光警报器
+            - listitem [ref=e218]: 火灾显示盘
+        - article [ref=e219]:
+          - generic [ref=e220]: III
+          - heading "火灾报警 / 消防联动控制器" [level=3] [ref=e221]
+          - paragraph [ref=e222]: 系统中枢,集中接收探测信号、按预设逻辑下发联动指令。
+          - list [ref=e224]:
+            - listitem [ref=e225]: JB-QB-GST200 系列火灾报警控制器
+            - listitem [ref=e226]: JB-QG-GST500 系列火灾报警控制器
+            - listitem [ref=e227]: GST-DGNK 系列控制器
+            - listitem [ref=e228]: 消防联动控制器
+            - listitem [ref=e229]: 多机联网控制器
+            - listitem [ref=e230]: 图形显示与远程监控
+        - article [ref=e231]:
+          - generic [ref=e232]: IV
+          - heading "消防配套系统" [level=3] [ref=e233]
+          - paragraph [ref=e234]: 广播、电话、电源、显示、机柜、配套软件等辅助子系统。
+          - list [ref=e236]:
+            - listitem [ref=e237]: 消防应急广播系统
+            - listitem [ref=e238]: 消防电话系统
+            - listitem [ref=e239]: 消防电源 / UPS
+            - listitem [ref=e240]: 图形显示装置 / CRT / TFT
+            - listitem [ref=e241]: 配套机柜
+            - listitem [ref=e242]: 配套调试与维护软件
+    - generic [ref=e243]:
+      - generic [ref=e244]: FEATURED PRODUCTS
+      - heading "代表产品 · 节选自海湾产品手册" [level=2] [ref=e245]
+      - paragraph [ref=e246]:
+        - text: 以下精选 6 款海湾火灾自动报警与消防联动控制系统中的代表型号,详细参数请
+        - link "联系海湾工程师" [ref=e247] [cursor=pointer]:
+          - /url: "#"
+        - text: 或下载完整产品手册。
+      - generic [ref=e248]:
+        - generic [ref=e249]:
+          - generic [ref=e250]: MODEL
+          - generic [ref=e251]: JB-QB-GST200H/2
+          - generic [ref=e252]: 火灾报警控制器
+          - img "JB-QB-GST200H/2" [ref=e253]
+        - generic [ref=e264]:
+          - heading "JB-QB-GST200H/2 火灾报警控制器" [level=3] [ref=e265]
+          - paragraph [ref=e266]: 海湾经典壁挂式火灾报警控制器,适用于中小型单体建筑及连锁商业网点。
+          - generic [ref=e267]:
+            - term [ref=e268]: 类型
+            - definition [ref=e269]: 壁挂式火灾报警控制器
+            - term [ref=e270]: 容量
+            - definition [ref=e271]: 详见产品手册
+            - term [ref=e272]: 总线
+            - definition [ref=e273]: 海湾两总线 / CAN 总线
+            - term [ref=e274]: 显示
+            - definition [ref=e275]: LCD 中文液晶显示屏
+            - term [ref=e276]: 认证
+            - definition [ref=e277]: CCC / CE
+          - paragraph [ref=e278]:
+            - strong [ref=e279]: "价值:"
+            - text: 结构紧凑、安装便捷、稳定可靠,适合多层住宅、小型商业、综合体楼层等场景的统一报警管理。
+      - generic [ref=e280]:
+        - generic [ref=e281]:
+          - generic [ref=e282]: MODEL
+          - generic [ref=e283]: JB-QG-GST500H
+          - generic [ref=e284]: 火灾报警控制器(联动型)
+          - img "JB-QG-GST500H" [ref=e285]
+        - generic [ref=e296]:
+          - heading "JB-QG-GST500H 火灾报警控制器(联动型)" [level=3] [ref=e297]
+          - paragraph [ref=e298]: 适用于中大型项目的联动型控制器,可扩展性强,支持多机联网与图形显示。
+          - generic [ref=e299]:
+            - term [ref=e300]: 类型
+            - definition [ref=e301]: 联动型火灾报警控制器
+            - term [ref=e302]: 容量
+            - definition [ref=e303]: 详见产品手册
+            - term [ref=e304]: 联网
+            - definition [ref=e305]: 支持 CAN 总线 / RS485 / 以太网
+            - term [ref=e306]: 联动
+            - definition [ref=e307]: 可编程逻辑,联动控制输出
+            - term [ref=e308]: 认证
+            - definition [ref=e309]: CCC / UL / CE
+          - paragraph [ref=e310]:
+            - strong [ref=e311]: "价值:"
+            - text: 为大中型建筑、超高层、储能电站等复杂场景提供集中报警 + 联动控制的一体化方案。
+      - generic [ref=e312]:
+        - generic [ref=e313]:
+          - generic [ref=e314]: MODEL
+          - generic [ref=e315]: GST-DYN-9201
+          - generic [ref=e316]: 点型感烟火灾探测器
+          - img "GST-DYN-9201" [ref=e317]
+        - generic [ref=e328]:
+          - heading "点型感烟火灾探测器" [level=3] [ref=e329]
+          - paragraph [ref=e330]: 基于光电感烟原理,适用于一般工业与民用建筑的火灾早期探测。
+          - generic [ref=e331]:
+            - term [ref=e332]: 原理
+            - definition [ref=e333]: 光电感烟
+            - term [ref=e334]: 工作电压
+            - definition [ref=e335]: 总线供电 24V
+            - term [ref=e336]: 指示
+            - definition [ref=e337]: 正常 / 火警状态指示灯
+            - term [ref=e338]: 兼容
+            - definition [ref=e339]: 海湾全系列控制器
+            - term [ref=e340]: 认证
+            - definition [ref=e341]: CCC
+          - paragraph [ref=e342]:
+            - strong [ref=e343]: "价值:"
+            - text: 为办公、酒店、住宅、商场等场景提供稳定可靠的前端感知,误报率低。
+      - generic [ref=e344]:
+        - generic [ref=e345]:
+          - generic [ref=e346]: MODEL
+          - generic [ref=e347]: GST-LD-8301
+          - generic [ref=e348]: 输入模块
+          - img "GST-LD-8301" [ref=e349]
+        - generic [ref=e360]:
+          - heading "GST-LD-8301 输入模块" [level=3] [ref=e361]
+          - paragraph [ref=e362]: 用于接收现场主动型设备(如水流指示器、压力开关)的开关量信号。
+          - generic [ref=e363]:
+            - term [ref=e364]: 类型
+            - definition [ref=e365]: 总线输入模块
+            - term [ref=e366]: 信号
+            - definition [ref=e367]: 无源开关量输入
+            - term [ref=e368]: 接线
+            - definition [ref=e369]: 两总线无极性
+            - term [ref=e370]: 安装
+            - definition [ref=e371]: 导轨 / 底座安装
+            - term [ref=e372]: 认证
+            - definition [ref=e373]: CCC
+          - paragraph [ref=e374]:
+            - strong [ref=e375]: "价值:"
+            - text: 完成现场设备状态接入,是消防联动系统可靠运行的关键环节。
+      - generic [ref=e376]:
+        - generic [ref=e377]:
+          - generic [ref=e378]: MODEL
+          - generic [ref=e379]: GST-LD-8302
+          - generic [ref=e380]: 输出模块
+          - img "GST-LD-8302" [ref=e381]
+        - generic [ref=e392]:
+          - heading "GST-LD-8302 输出模块" [level=3] [ref=e393]
+          - paragraph [ref=e394]: 用于控制器向现场设备(如警铃、广播、卷帘)下发联动控制信号。
+          - generic [ref=e395]:
+            - term [ref=e396]: 类型
+            - definition [ref=e397]: 总线输出模块
+            - term [ref=e398]: 输出
+            - definition [ref=e399]: 无源常开 / 常闭触点
+            - term [ref=e400]: 接线
+            - definition [ref=e401]: 两总线无极性
+            - term [ref=e402]: 反馈
+            - definition [ref=e403]: 支持动作反馈输入
+            - term [ref=e404]: 认证
+            - definition [ref=e405]: CCC
+          - paragraph [ref=e406]:
+            - strong [ref=e407]: "价值:"
+            - text: 通过统一的联动总线,实现从控制器到末端设备的高效驱动与状态反馈。
+      - generic [ref=e408]:
+        - generic [ref=e409]:
+          - generic [ref=e410]: MODEL
+          - generic [ref=e411]: GST-FX-90xx
+          - generic [ref=e412]: 吸气式感烟火灾探测系统
+          - img "GST-FX-90xx" [ref=e413]
+        - generic [ref=e424]:
+          - heading "吸气式感烟火灾探测系统" [level=3] [ref=e425]
+          - paragraph [ref=e426]: 通过主动吸气采样实现极早期烟雾探测,适用于数据中心、洁净厂房、储能场景。
+          - generic [ref=e427]:
+            - term [ref=e428]: 原理
+            - definition [ref=e429]: 主动吸气 + 激光散射
+            - term [ref=e430]: 灵敏度
+            - definition [ref=e431]: 四级可调,极早期预警
+            - term [ref=e432]: 采样管
+            - definition [ref=e433]: 毛细管 / 主管路可选
+            - term [ref=e434]: 应用
+            - definition [ref=e435]: 数据中心、储能、博物馆
+            - term [ref=e436]: 认证
+            - definition [ref=e437]: CCC / LPCB
+          - paragraph [ref=e438]:
+            - strong [ref=e439]: "价值:"
+            - text: 在火灾萌发阶段即可识别烟雾,为关键设施提供宝贵的处置时间与极早期预警能力。
+    - generic [ref=e440]:
+      - generic [ref=e441]: SELECTION GUIDE
+      - heading "选型矩阵 · 按场景找产品" [level=2] [ref=e442]
+      - paragraph [ref=e443]: 下表为常见建筑类型与推荐产品系列的对应关系,具体配置以项目设计为准。
+      - table [ref=e445]:
+        - rowgroup [ref=e446]:
+          - row "应用场景 探测器 现场模块 控制器 配套系统" [ref=e447]:
+            - columnheader "应用场景" [ref=e448]
+            - columnheader "探测器" [ref=e449]
+            - columnheader "现场模块" [ref=e450]
+            - columnheader "控制器" [ref=e451]
+            - columnheader "配套系统" [ref=e452]
+        - rowgroup [ref=e453]:
+          - row "高层写字楼 点型感烟 + 感温 输入 / 输出模块 JB-QG-GST500 系列 广播 / 电话 / 电源" [ref=e454]:
+            - cell "高层写字楼" [ref=e455]
+            - cell "点型感烟 + 感温" [ref=e456]
+            - cell "输入 / 输出模块" [ref=e457]
+            - cell "JB-QG-GST500 系列" [ref=e458]
+            - cell "广播 / 电话 / 电源" [ref=e459]
+          - row "商业综合体 点型感烟 + 声光 输入 / 输出 / 按钮 GST500 + 联网 图形显示 + 广播" [ref=e460]:
+            - cell "商业综合体" [ref=e461]
+            - cell "点型感烟 + 声光" [ref=e462]
+            - cell "输入 / 输出 / 按钮" [ref=e463]
+            - cell "GST500 + 联网" [ref=e464]
+            - cell "图形显示 + 广播" [ref=e465]
+          - row "酒店与餐饮 点型感烟 + 感温 输入 / 输出 JB-QB-GST200 系列 电话 / 电源" [ref=e466]:
+            - cell "酒店与餐饮" [ref=e467]
+            - cell "点型感烟 + 感温" [ref=e468]
+            - cell "输入 / 输出" [ref=e469]
+            - cell "JB-QB-GST200 系列" [ref=e470]
+            - cell "电话 / 电源" [ref=e471]
+          - row "工厂与仓储 紫外火焰 + 感温 输入 / 输出 GST500 联动型 广播 + 图形显示" [ref=e472]:
+            - cell "工厂与仓储" [ref=e473]
+            - cell "紫外火焰 + 感温" [ref=e474]
+            - cell "输入 / 输出" [ref=e475]
+            - cell "GST500 联动型" [ref=e476]
+            - cell "广播 + 图形显示" [ref=e477]
+          - row "储能电站 吸气式 + 感烟 + 气体 输入 / 输出 JB-QG-GST500 联网 广播 + UPS 电源" [ref=e478]:
+            - cell "储能电站" [ref=e479]
+            - cell "吸气式 + 感烟 + 气体" [ref=e480]
+            - cell "输入 / 输出" [ref=e481]
+            - cell "JB-QG-GST500 联网" [ref=e482]
+            - cell "广播 + UPS 电源" [ref=e483]
+          - row "文博场馆 吸气式 + 图像型 输入 / 输出 GST500 + 图形显示 广播 + 远程监控" [ref=e484]:
+            - cell "文博场馆" [ref=e485]
+            - cell "吸气式 + 图像型" [ref=e486]
+            - cell "输入 / 输出" [ref=e487]
+            - cell "GST500 + 图形显示" [ref=e488]
+            - cell "广播 + 远程监控" [ref=e489]
+          - row "智慧社区 点型感烟 + 感温 输入 / 输出 + 按钮 JB-QB-GST200 联网 物联网 + 远程监控" [ref=e490]:
+            - cell "智慧社区" [ref=e491]
+            - cell "点型感烟 + 感温" [ref=e492]
+            - cell "输入 / 输出 + 按钮" [ref=e493]
+            - cell "JB-QB-GST200 联网" [ref=e494]
+            - cell "物联网 + 远程监控" [ref=e495]
+          - row "超高层建筑 点型感烟 + 感温 + 线型光束 全系列 GST500 多机联网 广播 + 电话 + 电源" [ref=e496]:
+            - cell "超高层建筑" [ref=e497]
+            - cell "点型感烟 + 感温 + 线型光束" [ref=e498]
+            - cell "全系列" [ref=e499]
+            - cell "GST500 多机联网" [ref=e500]
+            - cell "广播 + 电话 + 电源" [ref=e501]
+    - generic [ref=e502]:
+      - generic [ref=e503]: FURTHER READING
+      - heading "下载完整产品手册 · 获取详细参数" [level=2] [ref=e504]
+      - paragraph [ref=e505]: 所有具体技术参数、容量、距离、点数等指标,请以《海湾火灾自动报警及消防联动控制系统 产品手册 Version 202512》为准。可通过下方按钮联系海湾获取手册与项目方案设计支持。
+      - generic [ref=e506]:
+        - button "联系海湾工程师" [ref=e507] [cursor=pointer]
+        - button "返回首页" [ref=e508] [cursor=pointer]
+    - generic [ref=e510]:
+      - generic [ref=e511]: "? 海湾安全技术有限公司 Version 202512"
+      - generic [ref=e512]: 本网站展示的产品信息仅供参考,不构成具体承诺或保证。海湾保留对相关产品配置、功能及技术信息进行更新调整的权利。

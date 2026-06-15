@@ -1,0 +1,5 @@
+[     249ms] [WARNING] Element not found: .scenes @ http://127.0.0.1:8000/static/assets/index-BSUR15AU.js:37
+[     253ms] [WARNING] Element not found: .scenes @ http://127.0.0.1:8000/static/assets/index-BSUR15AU.js:37
+[     255ms] [WARNING] Element not found: .series-grid @ http://127.0.0.1:8000/static/assets/index-BSUR15AU.js:37
+[     256ms] [WARNING] Element not found: .series-grid @ http://127.0.0.1:8000/static/assets/index-BSUR15AU.js:37
+[     371ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/favicon.ico:0

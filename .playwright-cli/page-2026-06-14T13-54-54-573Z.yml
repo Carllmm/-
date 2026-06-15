@@ -1,0 +1,186 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "GST 海湾安全技术" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: GST
+        - generic [ref=e7]: 海湾安全技术
+      - navigation [ref=e8]:
+        - link "首页" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+        - link "产品介绍" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+        - link "联系" [ref=e11] [cursor=pointer]:
+          - /url: "#"
+  - main [ref=e12]:
+    - generic [ref=e15]:
+      - heading "引领创新科技 捍卫安全真谛" [level=1] [ref=e16]:
+        - text: 引领创新科技
+        - text: 捍卫安全真谛
+      - paragraph [ref=e17]: 海湾®火灾自动报警及消防联动控制系统 — 从前期预警、智能逃生到后期灭火， 一站式消防整体解决方案提供商，守护每一寸建筑空间。
+      - generic [ref=e18]:
+        - button "了解系统架构" [ref=e19] [cursor=pointer]
+        - button "联系海湾工程师" [ref=e20] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]: 30+
+        - generic [ref=e25]: 行业积淀
+        - generic [ref=e26]: 自 1993 年深耕消防
+      - generic [ref=e27]:
+        - generic [ref=e28]: 100+
+        - generic [ref=e29]: 城市服务网络
+        - generic [ref=e30]: 全国销售服务网点
+      - generic [ref=e31]:
+        - generic [ref=e32]: 600+
+        - generic [ref=e33]: 资深工程师
+        - generic [ref=e34]: 提供专业智能高效服务
+      - generic [ref=e35]:
+        - generic [ref=e36]: "14"
+        - generic [ref=e37]: 大产品系列
+        - generic [ref=e38]: 预警—逃生—灭火全流程
+    - generic [ref=e39]:
+      - generic [ref=e40]: SYSTEM OVERVIEW
+      - heading "火灾自动报警与消防联动 — 全流程系统级方案" [level=2] [ref=e41]
+      - paragraph [ref=e42]:
+        - text: 海湾®火灾自动报警及消防联动控制系统由
+        - strong [ref=e43]: 火灾探测器及接口部件
+        - text: 、
+        - strong [ref=e44]: 现场模块及指示部件
+        - text: 、
+        - strong [ref=e45]: 火灾报警控制器 / 消防联动控制器
+        - text: 、
+        - strong [ref=e46]: 网络接口设备
+        - text: ，以及消防应急广播、消防电话、电源、图形显示装置等 配套子系统组成，可灵活适配从小型单体建筑到超高层、储能电站、大型场馆与工业场景 的不同需求。
+      - separator [ref=e47]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]: 01 · 探测层
+            - heading "火灾探测器及接口部件" [level=3] [ref=e52]
+            - paragraph [ref=e53]: 点型感烟 / 感温 / 紫外火焰 / 线型光束感烟 / 吸气式感烟 / 图像型,以及各类接口部件,构成系统感知前端。
+          - generic [ref=e54]:
+            - generic [ref=e55]: 02 · 现场层
+            - heading "现场模块及指示部件" [level=3] [ref=e56]
+            - paragraph [ref=e57]: 输入 / 输出模块、手动火灾报警按钮、火灾声光警报器、火灾显示盘,完成现场联动与人员告知。
+        - generic [ref=e59]:
+          - generic [ref=e60]: 03 · 控制层
+          - heading "火灾报警 / 消防联动控制器" [level=3] [ref=e61]
+          - paragraph [ref=e62]:
+            - text: 系统中枢,集中接收探测信号、按预设逻辑下发联动指令,典型型号如
+            - code [ref=e63]: JB-QB-GST200H/2
+            - text: 、
+            - code [ref=e64]: JB-QG-GST500H
+            - text: 等。
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e67]: 04 · 传输层
+            - heading "网络接口设备" [level=3] [ref=e68]
+            - paragraph [ref=e69]: CAN 总线 / RS485 / 以太网多协议联网,实现多控制器组网与城市消防远程监控接入。
+          - generic [ref=e70]:
+            - generic [ref=e71]: 05 · 配套层
+            - heading "辅助配套子系统" [level=3] [ref=e72]
+            - paragraph [ref=e73]: 消防应急广播、消防电话、UPS 电源、图形显示装置、CRT / TFT 显示屏、机柜等。
+    - generic [ref=e74]:
+      - generic [ref=e75]: PRODUCT CATEGORIES
+      - heading "四大产品系列 · 构建完整系统" [level=2] [ref=e76]
+      - paragraph [ref=e77]: 海湾围绕火灾自动报警及消防联动控制系统形成四大产品线,任意组合即可搭建项目所需的全套方案。
+      - generic [ref=e78]:
+        - article [ref=e79]:
+          - generic: I
+          - heading "火灾探测器及接口部件" [level=3] [ref=e80]
+          - paragraph [ref=e81]: 构建系统感知前端,精准识别各类火情信号。
+          - list [ref=e82]:
+            - listitem [ref=e83]: 点型感烟 / 感温探测器
+            - listitem [ref=e84]: 点型紫外火焰探测器
+            - listitem [ref=e85]: 线型光束感烟探测器
+            - listitem [ref=e86]: 吸气式感烟探测系统
+            - listitem [ref=e87]: 图像型火灾探测系统
+        - article [ref=e88]:
+          - generic: II
+          - heading "现场模块及指示部件" [level=3] [ref=e89]
+          - paragraph [ref=e90]: 完成现场联动与人员告知,搭建探测与控制之间的桥梁。
+          - list [ref=e91]:
+            - listitem [ref=e92]: 输入 / 输出模块
+            - listitem [ref=e93]: 手动火灾报警按钮
+            - listitem [ref=e94]: 火灾声光警报器
+            - listitem [ref=e95]: 火灾显示盘
+        - article [ref=e96]:
+          - generic: III
+          - heading "火灾报警 / 联动控制器" [level=3] [ref=e97]
+          - paragraph [ref=e98]: 系统中枢,集中处理信号并下发联动指令,支持多机联网。
+          - list [ref=e99]:
+            - listitem [ref=e100]: JB-QB-GST200 系列
+            - listitem [ref=e101]: JB-QG-GST500 系列
+            - listitem [ref=e102]: GST-DGNK 系列
+            - listitem [ref=e103]: 消防联动控制器
+        - article [ref=e104]:
+          - generic: IV
+          - heading "消防配套系统" [level=3] [ref=e105]
+          - paragraph [ref=e106]: 广播、电话、电源、显示、机柜等辅助子系统,确保系统稳定运行。
+          - list [ref=e107]:
+            - listitem [ref=e108]: 消防应急广播系统
+            - listitem [ref=e109]: 消防电话系统
+            - listitem [ref=e110]: 消防电源 / UPS
+            - listitem [ref=e111]: 图形显示装置
+            - listitem [ref=e112]: 配套机柜与软件
+    - generic [ref=e113]:
+      - generic [ref=e114]: APPLICATIONS
+      - heading "覆盖全行业 · 服务全场景" [level=2] [ref=e115]
+      - paragraph [ref=e116]: 海湾产品与服务覆盖商业、工业、住宅、市政、文化等各类建筑场景,典型应用领域如下。
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e119]: 商业综合体
+          - generic [ref=e120]: 购物中心、商场、超市
+        - generic [ref=e121]:
+          - generic [ref=e122]: 写字楼
+          - generic [ref=e123]: 商务楼宇、办公园区
+        - generic [ref=e124]:
+          - generic [ref=e125]: 酒店与餐饮
+          - generic [ref=e126]: 星级酒店、连锁餐饮
+        - generic [ref=e127]:
+          - generic [ref=e128]: 工厂与仓储
+          - generic [ref=e129]: 工业厂房、物流仓储
+        - generic [ref=e130]:
+          - generic [ref=e131]: 高层与超高层
+          - generic [ref=e132]: 高层办公、住宅塔楼
+        - generic [ref=e133]:
+          - generic [ref=e134]: 文博场馆
+          - generic [ref=e135]: 博物馆、图书馆、剧院
+        - generic [ref=e136]:
+          - generic [ref=e137]: 储能电站
+          - generic [ref=e138]: 电化学储能、新能源场站
+        - generic [ref=e139]:
+          - generic [ref=e140]: 智慧社区
+          - generic [ref=e141]: 住宅小区、智慧物业
+    - generic [ref=e142]:
+      - generic [ref=e143]: CERTIFICATIONS
+      - heading "国内外权威认证 · 品质可追溯" [level=2] [ref=e144]
+      - paragraph [ref=e145]: 海湾产品通过国内外多项权威认证,符合不同地区与行业的合规要求。
+      - generic "海湾产品权威认证" [ref=e146]:
+        - generic [ref=e147]:
+          - generic [ref=e148]: CCC
+          - generic [ref=e149]: UL
+          - generic [ref=e150]: LPCB
+          - generic [ref=e151]: CE
+          - generic [ref=e152]: SAI
+          - generic [ref=e153]: EAC
+          - generic [ref=e154]: CCC
+          - generic [ref=e155]: UL
+          - generic [ref=e156]: LPCB
+          - generic [ref=e157]: CE
+          - generic [ref=e158]: SAI
+          - generic [ref=e159]: EAC
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - generic [ref=e163]: NEXT STEP
+        - heading "需要为您项目定制消防方案?" [level=2] [ref=e164]
+        - paragraph [ref=e165]: 海湾拥有 600+ 资深技术工程师,服务网络覆盖全国 100+ 城市,可为商业综合体、 高层建筑、储能电站、智慧社区等场景提供量身定制的系统设计与产品选型支持。
+      - button "联系海湾工程师" [ref=e166] [cursor=pointer]
+    - generic [ref=e168]:
+      - generic [ref=e169]:
+        - generic [ref=e170]: GST
+        - generic [ref=e171]: 海湾安全技术有限公司
+      - generic [ref=e172]:
+        - generic [ref=e173]: 引领创新科技 捍卫安全真谛
+        - generic [ref=e174]: © 海湾安全技术有限公司 Version 202512
+        - generic [ref=e175]: 本网站展示的产品信息仅供参考,不构成具体承诺或保证。海湾保留对相关产品配置、功能及技术信息进行更新调整的权利。

@@ -1,0 +1,9 @@
+[     231ms] [WARNING] Element not found: .scenes @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     234ms] [WARNING] Element not found: .scenes @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     236ms] [WARNING] Element not found: .series-grid @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     236ms] [WARNING] Element not found: .series-grid @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     384ms] [WARNING] Element not found: .info-grid @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     385ms] [WARNING] Element not found: .info-grid @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     387ms] [WARNING] Element not found: .promise-grid @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     388ms] [WARNING] Element not found: .promise-grid @ http://127.0.0.1:8000/static/assets/index-BXMlZgkU.js:37
+[     406ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8000/favicon.ico:0

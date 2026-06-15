@@ -1,0 +1,135 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "GST 海湾安全技术" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: GST
+        - generic [ref=e7]: 海湾安全技术
+      - navigation [ref=e8]:
+        - link "首页" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+        - link "产品介绍" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+        - link "联系" [ref=e11] [cursor=pointer]:
+          - /url: "#"
+  - main [ref=e188]:
+    - generic [ref=e190]:
+      - generic [ref=e191]: CONTACT
+      - heading "联系海湾" [level=1] [ref=e192]
+      - paragraph [ref=e193]: 海湾服务网络覆盖全国 100+ 城市,拥有 600+ 资深技术工程师。 无论您处于方案设计、产品选型、项目调试还是运维阶段,均可通过以下方式与我们建立联系。
+    - generic [ref=e194]:
+      - generic [ref=e195]: GET IN TOUCH
+      - heading "海湾安全技术有限公司" [level=2] [ref=e196]
+      - paragraph [ref=e197]: 成立于 1993 年,总部位于河北秦皇岛,以下为我们常用的对外联系方式。
+      - generic [ref=e198]:
+        - article [ref=e199]:
+          - generic [ref=e200]: 服务热线
+          - generic [ref=e201]: 400-xxx-xxxx
+          - generic [ref=e202]: 7×24 小时技术支持
+        - article [ref=e203]:
+          - generic [ref=e204]: 商务邮箱
+          - generic [ref=e205]: contact@gst.com.cn
+          - generic [ref=e206]: 方案咨询 · 项目报价
+        - article [ref=e207]:
+          - generic [ref=e208]: 总部地址
+          - generic [ref=e209]: 河北省秦皇岛开发区长江东道
+          - generic [ref=e210]: 海湾工业园
+        - article [ref=e211]:
+          - generic [ref=e212]: 官方网站
+          - generic [ref=e213]: www.gst.com.cn
+          - generic [ref=e214]: 海湾商城:mall.gst.com.cn
+    - generic [ref=e215]:
+      - generic [ref=e216]: REQUEST A QUOTE
+      - heading "提交需求 · 获取定制方案" [level=2] [ref=e217]
+      - paragraph [ref=e218]: 填写下方表单,海湾工程师将在 1 个工作日内与您取得联系,提供产品选型与方案设计建议。
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - generic [ref=e221]:
+            - generic [ref=e222]:
+              - text: 姓名
+              - emphasis [ref=e223]: "*"
+            - textbox "姓名 *" [ref=e224]:
+              - /placeholder: 请输入您的姓名
+          - generic [ref=e225]:
+            - generic [ref=e226]: 公司 / 单位
+            - textbox "公司 / 单位" [ref=e227]:
+              - /placeholder: 所在公司或单位名称
+        - generic [ref=e228]:
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - text: 联系电话
+              - emphasis [ref=e231]: "*"
+            - textbox "联系电话 *" [ref=e232]:
+              - /placeholder: 例如:13800000000
+          - generic [ref=e233]:
+            - generic [ref=e234]: 电子邮箱
+            - textbox "电子邮箱" [ref=e235]:
+              - /placeholder: name@company.com
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - generic [ref=e238]:
+              - text: 项目类型
+              - emphasis [ref=e239]: "*"
+            - combobox "项目类型 *" [ref=e240]:
+              - option "请选择项目类型" [disabled] [selected]
+              - option "商业综合体"
+              - option "写字楼"
+              - option "酒店与餐饮"
+              - option "工厂与仓储"
+              - option "高层与超高层"
+              - option "文博场馆"
+              - option "储能电站"
+              - option "智慧社区"
+              - option "其他"
+          - generic [ref=e241]:
+            - generic [ref=e242]: 项目所在地
+            - textbox "项目所在地" [ref=e243]:
+              - /placeholder: 如:北京市朝阳区
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - text: 需求描述
+            - emphasis [ref=e246]: "*"
+          - textbox "需求描述 *" [ref=e247]:
+            - /placeholder: 请简要描述项目背景、建筑规模、所需产品系列或解决方案等信息。
+        - button "提交需求" [ref=e249] [cursor=pointer]
+    - generic [ref=e250]:
+      - generic [ref=e251]: SERVICE PROMISE
+      - heading "服务承诺 · 建筑消防全生命周期伙伴" [level=2] [ref=e252]
+      - paragraph [ref=e253]: 海湾以遍布全国的服务网络与数字化服务平台,为客户提供建筑消防设施的全生命周期服务。
+      - generic [ref=e254]:
+        - generic [ref=e255]:
+          - generic: 专业团队
+          - generic [ref=e256]: 600+ 资深技术工程师,提供专业、智能、高效的服务支持。
+        - generic [ref=e257]:
+          - generic: 全国网络
+          - generic [ref=e258]: 销售服务网络覆盖全国 100+ 城市,响应及时。
+        - generic [ref=e259]:
+          - generic: 方案定制
+          - generic [ref=e260]: 根据项目类型、建筑规模与合规要求,量身定制系统方案。
+        - generic [ref=e261]:
+          - generic: 全生命周期
+          - generic [ref=e262]: 从前期设计、产品供货、安装调试到运维升级,一站式陪伴。
+        - generic [ref=e263]:
+          - generic: 认证保障
+          - generic [ref=e264]: 产品通过 CCC、UL、LPCB、CE、SAI、EAC 等多项认证。
+        - generic [ref=e265]:
+          - generic: 数字平台
+          - generic [ref=e266]: 依托海湾数字化服务平台,实现设备档案、巡检与远程诊断。
+    - generic [ref=e268]:
+      - generic [ref=e269]:
+        - generic [ref=e270]: FOLLOW US
+        - heading "关注海湾 · 第一时间获取行业资讯" [level=2] [ref=e271]
+        - paragraph [ref=e272]: 关注海湾官方微信或进入"海湾服务"小程序,获取产品手册下载、技术资料、 培训课程与项目案例。
+      - generic [ref=e273]:
+        - generic [ref=e274]:
+          - generic [ref=e275]: 官方微信
+          - generic [ref=e276]: 海湾安全技术
+        - generic [ref=e277]:
+          - generic [ref=e278]: 小程序
+          - generic [ref=e279]: 海湾服务
+        - generic [ref=e280]:
+          - generic [ref=e281]: 天猫 / 京东
+          - generic [ref=e282]: 海湾消防旗舰店
+    - generic [ref=e284]:
+      - generic [ref=e285]: © 海湾安全技术有限公司 Version 202512
+      - generic [ref=e286]: 本网站展示的产品信息仅供参考,不构成具体承诺或保证。海湾保留对相关产品配置、功能及技术信息进行更新调整的权利。

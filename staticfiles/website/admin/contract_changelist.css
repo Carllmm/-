@@ -1,0 +1,66 @@
+/* 联系表单 changelist 表格对齐与留白 */
+#changelist-form .results table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+#changelist-form .results thead th,
+#changelist-form .results tbody td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-bottom: 1px solid #ebeef5;
+  line-height: 1.5;
+}
+
+#changelist-form .results thead th {
+  font-weight: 600;
+  background: #f5f7fa;
+  color: #303133;
+  text-align: left;
+  letter-spacing: 0.3px;
+}
+
+#changelist-form .results tbody tr:hover td {
+  background: #f5fafe;
+}
+
+/* 列宽(checkbox 列是第 1 列,后面是 list_display 顺序) */
+#changelist-form .results thead th:nth-child(1),
+#changelist-form .results tbody td:nth-child(1) { width: 44px;  text-align: center; }
+
+#changelist-form .results thead th:nth-child(2),
+#changelist-form .results tbody td:nth-child(2) { width: 70px;  text-align: center; }
+
+#changelist-form .results thead th:nth-child(3),
+#changelist-form .results tbody td:nth-child(3) { width: 110px; }
+
+#changelist-form .results thead th:nth-child(4),
+#changelist-form .results tbody td:nth-child(4) { width: 220px; }
+
+#changelist-form .results thead th:nth-child(5),
+#changelist-form .results tbody td:nth-child(5) { width: 150px; }
+
+#changelist-form .results thead th:nth-child(6),
+#changelist-form .results tbody td:nth-child(6) { width: 240px; }
+
+#changelist-form .results thead th:nth-child(7),
+#changelist-form .results tbody td:nth-child(7) { width: 150px; }
+
+#changelist-form .results thead th:nth-child(8),
+#changelist-form .results tbody td:nth-child(8) { width: 220px; }
+
+#changelist-form .results thead th:nth-child(9),
+#changelist-form .results tbody td:nth-child(9) { width: 360px; }
+
+#changelist-form .results thead th:nth-child(10),
+#changelist-form .results tbody td:nth-child(10) { width: 190px; }
+
+#changelist-form .results tbody td.field-id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #606266;
+}

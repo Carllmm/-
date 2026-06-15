@@ -1,0 +1,99 @@
+{% extends "admin/base_site.html" %}
+{% load i18n static %}
+
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">{% trans "Home" %}</a>
+  &rsaquo; <a href="{% url "admin:website_contract_changelist" %}">联系表单</a>
+  &rsaquo; {% trans "提交统计" %}
+</div>
+{% endblock %}
+
+{% block content %}
+<h1>联系表单 · 提交统计</h1>
+
+<p style="color:#666;margin:6px 0 18px;">
+  数据来源:<code>website_contract</code> 表 · 共 <b>{{ total }}</b> 条真实记录
+  &nbsp;|&nbsp; <a href="{% url "admin:website_contract_changelist" %}">查看明细</a>
+  &nbsp;|&nbsp; <a href="{% url "admin:website_contract_export" %}">导出 CSV</a>
+</p>
+
+<div style="display:flex; gap:16px; flex-wrap:wrap;">
+
+  <div style="flex:1; min-width:280px; background:#fff; padding:16px 18px; border:1px solid #e5e7eb; border-radius:6px;">
+    <h2 style="margin:0 0 10px; font-size:14px; color:#374151;">📊 按项目类型</h2>
+    {% if by_type %}
+    <table style="width:100%; border-collapse:collapse;">
+      <thead>
+        <tr style="text-align:left; color:#6b7280; font-size:12px;">
+          <th style="padding:6px 0; border-bottom:1px solid #e5e7eb;">项目类型</th>
+          <th style="padding:6px 0; border-bottom:1px solid #e5e7eb; text-align:right;">条数</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in by_type %}
+        <tr>
+          <td style="padding:8px 0; border-bottom:1px solid #f1f5f9;">{{ row.project_type }}</td>
+          <td style="padding:8px 0; border-bottom:1px solid #f1f5f9; text-align:right; font-weight:600;">{{ row.count }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <p style="color:#9ca3af;">暂无数据</p>
+    {% endif %}
+  </div>
+
+  <div style="flex:1; min-width:280px; background:#fff; padding:16px 18px; border:1px solid #e5e7eb; border-radius:6px;">
+    <h2 style="margin:0 0 10px; font-size:14px; color:#374151;">📈 近 7 天提交趋势</h2>
+    <table style="width:100%; border-collapse:collapse;">
+      {% for day, count in recent %}
+      <tr>
+        <td style="padding:6px 0; width:90px; color:#6b7280; font-family:monospace;">{{ day }}</td>
+        <td style="padding:6px 0 6px 8px;">
+          {% if count %}
+            <span style="display:inline-block; background:#3b82f6; height:20px; min-width:28px; border-radius:3px; color:#fff; font-size:12px; line-height:20px; padding:0 8px;">{{ count }}</span>
+          {% else %}
+            <span style="color:#cbd5e1; font-size:12px;">—</span>
+          {% endif %}
+        </td>
+      </tr>
+      {% empty %}
+      <tr><td colspan="2" style="color:#9ca3af;">暂无数据</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+
+</div>
+
+<h2 style="margin:24px 0 8px; font-size:14px; color:#374151;">📬 最新 5 条提交</h2>
+<div style="background:#fff; border:1px solid #e5e7eb; border-radius:6px; overflow:hidden;">
+  <table style="width:100%; border-collapse:collapse;">
+    <thead>
+      <tr style="background:#f9fafb; text-align:left; font-size:12px; color:#6b7280;">
+        <th style="padding:8px 12px;">ID</th>
+        <th style="padding:8px 12px;">时间</th>
+        <th style="padding:8px 12px;">姓名</th>
+        <th style="padding:8px 12px;">电话</th>
+        <th style="padding:8px 12px;">项目类型</th>
+        <th style="padding:8px 12px;">需求</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for c in latest %}
+      <tr style="border-top:1px solid #f1f5f9;">
+        <td style="padding:8px 12px; font-family:monospace;">#{{ c.id }}</td>
+        <td style="padding:8px 12px; color:#6b7280;">{{ c.created_at|date:"Y-m-d H:i" }}</td>
+        <td style="padding:8px 12px;">{{ c.name }}</td>
+        <td style="padding:8px 12px; font-family:monospace;">{{ c.phone }}</td>
+        <td style="padding:8px 12px;">{{ c.project_type }}</td>
+        <td style="padding:8px 12px; color:#6b7280;">{{ c.description|truncatechars:40 }}</td>
+      </tr>
+      {% empty %}
+      <tr><td colspan="6" style="padding:18px 12px; text-align:center; color:#9ca3af;">暂无提交</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+{% endblock %}

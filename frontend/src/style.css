@@ -1,0 +1,109 @@
+﻿/* ==========================================================================
+   海湾火灾自动报警及消防联动控制系统 · 官网
+   风格基调: 高端轻奢、克制、静态、无动画
+   ========================================================================== */
+
+:root {
+  --ink:        #0c0e12;          /* 主深色 */
+  --ink-2:      #141821;          /* 次深色(面板) */
+  --ink-3:      #1e2330;          /* 边框/分隔 */
+  --paper:      #f5f3ee;          /* 米白底 */
+  --paper-2:    #ece8df;          /* 米白副 */
+  --gold:       #c8a96a;          /* 香槟金 */
+  --gold-2:     #b8924d;          /* 深金 */
+  --gold-soft:  #e8dcc0;          /* 浅金 */
+  --text:       #2a2e36;          /* 正文 */
+  --text-soft:  #6b6f78;          /* 次要文字 */
+  --line:       #d6cfc0;          /* 米色分隔线 */
+  --danger:     #b53f2c;          /* 消防红(克制使用) */
+
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong",
+           "Georgia", "Times New Roman", serif;
+  --sans:  "Inter", "PingFang SC", "Microsoft YaHei", "Segoe UI",
+           system-ui, -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { margin: 0; padding: 0; min-height: 100%; }
+body {
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  color: var(--ink);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+h1 { font-size: 44px; line-height: 1.25; }
+h2 { font-size: 30px; line-height: 1.3; }
+h3 { font-size: 20px; line-height: 1.4; }
+p  { margin: 0 0 12px; }
+
+a { color: var(--gold-2); text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: var(--gold-2); }
+
+/* 通用容器 */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+
+/* 细金线 — 高端分隔 */
+.gold-rule { height: 1px; background: linear-gradient(90deg, transparent, var(--gold) 30%, var(--gold) 70%, transparent); border: 0; margin: 32px 0; }
+
+/* 章节标题块 */
+.section-title { padding: 96px 0 8px; }
+.section-title .eyebrow {
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.32em;
+  color: var(--gold-2);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.section-title h2 { max-width: 760px; }
+.section-title .lede {
+  margin-top: 18px;
+  max-width: 720px;
+  color: var(--text-soft);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* 按钮 — 静态,无动画 */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--gold);
+  cursor: pointer;
+  text-transform: uppercase;
+  font-family: var(--sans);
+}
+.btn:hover { background: var(--gold); color: var(--ink); }
+.btn-solid { background: var(--gold); color: var(--ink); }
+.btn-solid:hover { background: var(--gold-2); }
+.btn-dark { border-color: var(--ink); color: var(--ink); }
+.btn-dark:hover { background: var(--ink); color: var(--gold); }
+
+/* 通用栅格 */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; }
+@media (max-width: 960px) {
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  h1 { font-size: 34px; }
+  h2 { font-size: 24px; }
+}
+@media (max-width: 640px) {
+  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+  .container { padding: 0 20px; }
+  .section-title { padding-top: 64px; }
+}

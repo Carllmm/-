@@ -1,0 +1,137 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "GST 海湾安全技术" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: GST
+        - generic [ref=e7]: 海湾安全技术
+      - navigation [ref=e8]:
+        - link "首页" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+        - link "产品介绍" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+        - link "联系" [ref=e11] [cursor=pointer]:
+          - /url: "#"
+  - main [ref=e12]:
+    - generic [ref=e14]:
+      - generic [ref=e15]: CONTACT
+      - heading "��ϵ����" [level=1] [ref=e16]
+      - paragraph [ref=e17]: ����������縲��ȫ�� 100+ ����,ӵ�� 600+ ���������ʦ�� ���������ڷ�����ơ���Ʒѡ�͡���Ŀ���Ի�����ά�׶�,����ͨ�����·�ʽ�����ǽ�����ϵ��
+    - generic [ref=e18]:
+      - generic [ref=e19]: GET IN TOUCH
+      - heading "���尲ȫ�������޹�˾" [level=2] [ref=e20]
+      - paragraph [ref=e21]: ������ 1993 ��,�ܲ�λ�ںӱ��ػʵ�,����Ϊ���ǳ��õĶ�����ϵ��ʽ��
+      - generic [ref=e22]:
+        - article [ref=e23]:
+          - generic [ref=e24]: "?"
+          - generic [ref=e25]: ��������
+          - generic [ref=e26]: 400-xxx-xxxx
+          - generic [ref=e27]: 7��24 Сʱ����֧��
+        - article [ref=e28]:
+          - generic [ref=e29]: "?"
+          - generic [ref=e30]: ��������
+          - generic [ref=e31]: contact@gst.com.cn
+          - generic [ref=e32]: ������ѯ �� ��Ŀ����
+        - article [ref=e33]:
+          - generic [ref=e34]: �ܲ���ַ
+          - generic [ref=e35]: �ӱ�ʡ�ػʵ���������������
+          - generic [ref=e36]: ���幤ҵ԰
+        - article [ref=e37]:
+          - generic [ref=e38]: �ٷ���վ
+          - generic [ref=e39]: www.gst.com.cn
+          - generic [ref=e40]: �����̳�:mall.gst.com.cn
+    - generic [ref=e41]:
+      - generic [ref=e42]: REQUEST A QUOTE
+      - heading "�ύ���� �� ��ȡ���Ʒ���" [level=2] [ref=e43]
+      - paragraph [ref=e44]: ��д�·�����,���幤��ʦ���� 1 ��������������ȡ����ϵ,�ṩ��Ʒѡ���뷽����ƽ��顣
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]:
+              - text: ����
+              - emphasis [ref=e49]: "*"
+            - textbox "���� *" [ref=e50]:
+              - /placeholder: ��������������
+          - generic [ref=e51]:
+            - generic [ref=e52]: ��˾ / ��λ
+            - textbox "��˾ / ��λ" [ref=e53]:
+              - /placeholder: ���ڹ�˾��λ����
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - text: ��ϵ�绰
+              - emphasis [ref=e57]: "*"
+            - textbox "��ϵ�绰 *" [ref=e58]:
+              - /placeholder: ����:13800000000
+          - generic [ref=e59]:
+            - generic [ref=e60]: ��������
+            - textbox "��������" [ref=e61]:
+              - /placeholder: name@company.com
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - text: ��Ŀ����
+              - emphasis [ref=e65]: "*"
+            - combobox "��Ŀ���� *" [ref=e66]:
+              - option "��ѡ����Ŀ����" [disabled] [selected]
+              - option "��ҵ�ۺ���"
+              - option "д��¥"
+              - option "�Ƶ������"
+              - option "������ִ�"
+              - option "�߲��볬�߲�"
+              - option "�Ĳ�����"
+              - option "���ܵ�վ"
+              - option "�ǻ�����"
+              - option "����"
+          - generic [ref=e67]:
+            - generic [ref=e68]: ��Ŀ���ڵ�
+            - textbox "��Ŀ���ڵ�" [ref=e69]:
+              - /placeholder: ��:�����г�����
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - text: ��������
+            - emphasis [ref=e72]: "*"
+          - textbox "�������� *" [ref=e73]:
+            - /placeholder: ���Ҫ������Ŀ������������ģ�������Ʒϵ�л�����������Ϣ��
+        - button "�ύ����" [ref=e75] [cursor=pointer]
+    - generic [ref=e76]:
+      - generic [ref=e77]: SERVICE PROMISE
+      - heading "�����ŵ �� ��������ȫ�������ڻ��" [level=2] [ref=e78]
+      - paragraph [ref=e79]: �����Ա鲼ȫ���ķ������������ֻ�����ƽ̨,Ϊ�ͻ��ṩ����������ʩ��ȫ�������ڷ���
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]: רҵ�Ŷ�
+          - generic [ref=e83]: 600+ ���������ʦ,�ṩרҵ�����ܡ���Ч�ķ���֧�֡�
+        - generic [ref=e84]:
+          - generic [ref=e85]: ȫ������
+          - generic [ref=e86]: ���۷������縲��ȫ�� 100+ ����,��Ӧ��ʱ��
+        - generic [ref=e87]:
+          - generic: ��������
+          - generic [ref=e88]: ������Ŀ���͡�������ģ��Ϲ�Ҫ��,��������ϵͳ������
+        - generic [ref=e89]:
+          - generic: ȫ��������
+          - generic [ref=e90]: ��ǰ����ơ���Ʒ��������װ���Ե���ά����,һվʽ��顣
+        - generic [ref=e91]:
+          - generic: ��֤����
+          - generic [ref=e92]: ��Ʒͨ�� CCC��UL��LPCB��CE��SAI��EAC �ȶ�����֤��
+        - generic [ref=e93]:
+          - generic: ����ƽ̨
+          - generic [ref=e94]: ���к������ֻ�����ƽ̨,ʵ���豸������Ѳ����Զ����ϡ�
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - generic [ref=e98]: FOLLOW US
+        - heading "��ע���� �� ��һʱ���ȡ��ҵ��Ѷ" [level=2] [ref=e99]
+        - paragraph [ref=e100]: ��ע����ٷ�΢�Ż����"�������"С����,��ȡ��Ʒ�ֲ����ء��������ϡ� ��ѵ�γ�����Ŀ������
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - generic [ref=e103]: �ٷ�΢��
+          - generic [ref=e104]: ���尲ȫ����
+        - generic [ref=e105]:
+          - generic [ref=e106]: С����
+          - generic [ref=e107]: �������
+        - generic [ref=e108]:
+          - generic [ref=e109]: ��è / ����
+          - generic [ref=e110]: ���������콢��
+    - generic [ref=e112]:
+      - generic [ref=e113]: "? ���尲ȫ�������޹�˾��Version 202512"
+      - generic [ref=e114]: ����վչʾ�Ĳ�Ʒ��Ϣ�����ο�,�����ɾ����ŵ��֤�����屣������ز�Ʒ���á����ܼ�������Ϣ���и��µ�����Ȩ����
